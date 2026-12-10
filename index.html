@@ -1,50 +1,471 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>마라톤 레이더 — 2027 마라톤 일정·접수</title>
-  <meta name="naver-site-verification" content="662d04444f77c3cfa500f737128cc85534df805a" />
-  <meta name="google-site-verification" content="b-VzlLJyf904FqrSCo1pvnyfzc57-Qg1Xrjz4W_Jf70" />
-  <meta name="description" content="2027 국내·해외 메이저 마라톤 일정과 접수 D-day를 한눈에 보는 마라톤 레이더. 잠시 후 marathon-radar 페이지로 이동합니다." />
-  <meta name="robots" content="index, follow" />
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6558413922757166"
-       crossorigin="anonymous"></script>
-  <link rel="canonical" href="https://gazuang10.github.io/marathon-radar/" />
-  <meta http-equiv="refresh" content="0; url=https://gazuang10.github.io/marathon-radar/" />
-  <script>location.replace("https://gazuang10.github.io/marathon-radar/");</script>
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
-           background: radial-gradient(900px 420px at 50% -160px, rgba(201, 255, 61, 0.10), transparent 70%), #080a0e;
-           color: #eef2f5; font-family: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo",
-           "Malgun Gothic", "Segoe UI", Roboto, sans-serif; padding: 24px; }
-    .box { text-align: center; max-width: 420px; }
-    .mark { width: 56px; height: 56px; border-radius: 16px; }
-    h1 { font-size: 22px; margin: 14px 0 10px; letter-spacing: -0.02em; }
-    p { font-size: 14px; color: #8b95a5; margin: 0 0 18px; line-height: 1.6; }
-    a.cta { display: inline-block; padding: 13px 24px; border-radius: 12px; background: #c9ff3d;
-            color: #0a0c10; text-decoration: none; font-weight: 800; font-size: 15px; }
-    .links { margin-top: 18px; font-size: 12.5px; color: #8b95a5; }
-    .links a { color: #c9ff3d; text-decoration: none; }
-    .links a:hover { text-decoration: underline; }
-    .links span { color: #3c4450; margin: 0 8px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>마라톤 레이더 — 2027 국내·해외 마라톤 일정과 접수 D-day 가이드</title>
+<meta name="naver-site-verification" content="662d04444f77c3cfa500f737128cc85534df805a" />
+<meta name="google-site-verification" content="b-VzlLJyf904FqrSCo1pvnyfzc57-Qg1Xrjz4W_Jf70" />
+<meta name="description" content="2027년 국내 메이저 마라톤 10개 대회와 해외 8대 메이저(Abbott WMM)의 대회일·접수 기간·코스 특성을 정리한 마라톤 레이더. 선착순·추첨 접수 전략, 해외 메이저 참가 방법, 접수 전 체크리스트까지 한 페이지에 담았습니다.">
+<meta name="keywords" content="2027 마라톤 일정, 마라톤 접수, 서울마라톤, 대구마라톤, 합천벚꽃마라톤, 춘천마라톤, 인천 K마라톤, 고구려마라톤, 세계 8대 마라톤, Abbott World Marathon Majors, 보스턴마라톤, 뉴욕마라톤, 베를린마라톤">
+<meta name="author" content="마라톤 레이더">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0a0c10">
+<link rel="canonical" href="https://gazuang10.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="마라톤 레이더">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="마라톤 레이더 — 2027 국내·해외 마라톤 일정과 접수 가이드">
+<meta property="og:description" content="2027 국내 메이저 10개 대회 + 해외 8대 메이저 일정·접수 현황과 접수 전략을 한 페이지에. 전체 일정은 무료 웹앱에서 필터·검색으로 확인하세요.">
+<meta property="og:url" content="https://gazuang10.github.io/">
+<meta property="og:image" content="https://gazuang10.github.io/marathon-radar/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="마라톤 레이더 — 2027 마라톤 일정·접수 가이드">
+<meta name="twitter:description" content="2027 국내·해외 마라톤 18개 대회 일정과 접수 현황, 접수 전략과 체크리스트.">
+<meta name="twitter:image" content="https://gazuang10.github.io/marathon-radar/icon-512.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6558413922757166"
+     crossorigin="anonymous"></script>
+<link rel="icon" href="https://gazuang10.github.io/marathon-radar/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://gazuang10.github.io/marathon-radar/icon-192.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "마라톤 레이더",
+  "alternateName": "Marathon Radar",
+  "url": "https://gazuang10.github.io/",
+  "description": "2027년 국내 메이저 마라톤과 해외 8대 메이저의 일정·접수 기간·코스 특성을 정리한 러너용 정보 사이트",
+  "inLanguage": "ko-KR",
+  "publisher": {
+    "@type": "Organization",
+    "name": "마라톤 레이더",
+    "url": "https://gazuang10.github.io/"
+  }
+}
+</script>
+<style>
+  :root {
+    --bg: #080a0e;
+    --surface: #12161d;
+    --surface-2: #191e27;
+    --line: rgba(255, 255, 255, 0.09);
+    --line-strong: rgba(255, 255, 255, 0.18);
+    --text: #eef2f5;
+    --muted: #8b95a5;
+    --accent: #c9ff3d;
+    --accent-ink: #0a0c10;
+    --accent-text: #c9ff3d;
+    --accent-soft: rgba(201, 255, 61, 0.12);
+    --radius: 16px;
+    --maxw: 880px;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f3f4ef;
+      --surface: #ffffff;
+      --surface-2: #f1f3ec;
+      --line: rgba(14, 20, 24, 0.10);
+      --line-strong: rgba(14, 20, 24, 0.18);
+      --text: #11161c;
+      --muted: #5b6573;
+      --accent: #b6ef00;
+      --accent-ink: #101610;
+      --accent-text: #4a7d00;
+      --accent-soft: rgba(120, 200, 0, 0.14);
+      color-scheme: light;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(900px 420px at 50% -180px, rgba(201, 255, 61, 0.10), transparent 70%),
+      var(--bg);
+    color: var(--text);
+    font-family: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent-text); }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+
+  header.site {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 86%, transparent);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .site-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; max-width: var(--maxw); margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 9px; text-decoration: none; color: var(--text); }
+  .brand img { width: 30px; height: 30px; border-radius: 8px; }
+  .brand strong { font-size: 15px; font-weight: 800; letter-spacing: -0.02em; }
+  .brand span { display: block; font-size: 9px; letter-spacing: 0.14em; color: var(--muted); font-weight: 700; }
+  nav.top { display: flex; gap: 14px; font-size: 12.5px; font-weight: 700; }
+  nav.top a { color: var(--muted); text-decoration: none; }
+  nav.top a:hover { color: var(--text); }
+  @media (max-width: 620px) { nav.top { display: none; } }
+
+  main { padding: 30px 0 10px; }
+
+  .hero h1 {
+    font-size: clamp(24px, 5vw, 36px);
+    line-height: 1.28;
+    letter-spacing: -0.035em;
+    margin: 0 0 12px;
+    word-break: keep-all;
+  }
+  .hero h1 em { font-style: normal; color: var(--accent-text); }
+  .hero p.lead { font-size: 14px; color: var(--muted); margin: 0 0 20px; word-break: keep-all; }
+  .hero p.lead b { color: var(--text); }
+  .kicker {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    color: var(--accent-text);
+    background: var(--accent-soft);
+    border: 1px solid color-mix(in srgb, var(--accent-text) 32%, transparent);
+    border-radius: 999px;
+    padding: 4px 10px;
+    margin-bottom: 14px;
+  }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 4px 0 8px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: transform 0.15s, background 0.15s, border-color 0.15s;
+  }
+  .btn:active { transform: scale(0.98); }
+  .btn--primary { background: var(--accent); color: var(--accent-ink); }
+  .btn--ghost { border-color: var(--line-strong); color: var(--text); background: var(--surface); }
+  .btn--ghost:hover { border-color: var(--accent-text); }
+
+  .stats { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 8px; }
+  .stat {
+    flex: 1 1 140px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .stat b { display: block; font-size: 20px; font-weight: 800; letter-spacing: -0.03em; }
+  .stat span { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+
+  section.block { margin: 34px 0; }
+  section.block > h2 {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    margin: 0 0 6px;
+  }
+  section.block > p.sub { font-size: 12.5px; color: var(--muted); margin: 0 0 16px; }
+  .card {
+    padding: 18px 20px;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: var(--surface);
+  }
+  .card + .card { margin-top: 12px; }
+  .card h3 { font-size: 14px; font-weight: 800; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .card p, .card li { font-size: 13px; color: var(--muted); word-break: keep-all; }
+  .card p { margin: 0 0 8px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card b, .card strong { color: var(--text); }
+  .card ul, .card ol { margin: 8px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
+  .card li::marker { color: var(--accent-text); font-weight: 800; }
+
+  .table-scroll { overflow-x: auto; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); }
+  table.schedule { width: 100%; border-collapse: collapse; min-width: 720px; }
+  table.schedule th, table.schedule td {
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 12px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  table.schedule th {
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    background: var(--surface-2);
+    white-space: nowrap;
+    position: sticky; top: 0;
+  }
+  table.schedule tr:last-child td { border-bottom: 0; }
+  table.schedule td { color: var(--muted); }
+  table.schedule td b { color: var(--text); font-size: 12.5px; }
+  .tbl-sub { font-size: 10.5px; opacity: 0.85; }
+  .tbl-bike { font-size: 10.5px; white-space: nowrap; }
+  .status-pill {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 2px 7px;
+    border-radius: 999px;
+    white-space: nowrap;
+    border: 1px solid transparent;
+  }
+  .st-open { color: #0a0c10; background: #c9ff3d; }
+  .st-soon { color: #ffb59a; background: rgba(255, 122, 69, 0.16); border-color: rgba(255, 122, 69, 0.35); }
+  .st-upcoming { color: #9fc2ff; background: rgba(90, 150, 255, 0.14); border-color: rgba(90, 150, 255, 0.3); }
+  .st-closed { color: var(--muted); background: rgba(139, 149, 165, 0.12); border-color: var(--line); }
+  .st-tba { color: var(--muted); background: transparent; border-color: var(--line-strong); border-style: dashed; }
+
+  .month-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 4px; }
+  .month { padding: 12px 14px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); }
+  .month b { display: block; font-size: 12px; letter-spacing: 0.02em; color: var(--accent-text); margin-bottom: 4px; }
+  .month span { font-size: 12px; color: var(--muted); line-height: 1.55; display: block; }
+
+  .faq dt { font-size: 13.5px; font-weight: 800; color: var(--text); margin-top: 16px; }
+  .faq dd { font-size: 13px; color: var(--muted); margin: 6px 0 0; word-break: keep-all; }
+  .faq dt:first-child { margin-top: 0; }
+
+  footer.site { margin-top: 40px; border-top: 1px solid var(--line); padding: 22px 0 34px; }
+  footer.site .wrap { display: flex; flex-direction: column; gap: 6px; }
+  footer.site p { margin: 0; font-size: 11.5px; color: var(--muted); }
+  footer.site p.foot-brand { font-size: 12.5px; font-weight: 700; color: var(--text); }
+  footer.site a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+  footer.site a:hover { color: var(--text); }
+  .note { font-size: 11px; color: var(--muted); opacity: 0.85; line-height: 1.6; }
+</style>
 </head>
 <body>
-  <div class="box">
-    <img class="mark" src="https://gazuang10.github.io/marathon-radar/icon-512.png" alt="마라톤 레이더 아이콘" width="56" height="56" />
-    <h1>마라톤 레이더</h1>
-    <p>
-      2027년 국내 메이저와 해외 8대 메이저 마라톤의 <b>대회일</b>과 <b>접수 시작·마감 D-day</b>를
-      한 화면에서 확인하는 무료 정보 서비스입니다. 잠시 후 일정 페이지로 이동합니다.
+
+<header class="site">
+  <div class="site-inner">
+    <a class="brand" href="https://gazuang10.github.io/">
+      <img src="https://gazuang10.github.io/marathon-radar/icon-512.png" alt="마라톤 레이더 로고" width="30" height="30">
+      <span style="display:block">
+        <strong>마라톤 레이더</strong>
+        <span>2027 RUN CALENDAR</span>
+      </span>
+    </a>
+    <nav class="top">
+      <a href="#schedule">2027 일정</a>
+      <a href="#strategy">접수 전략</a>
+      <a href="#guide">코스·준비</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://gazuang10.github.io/marathon-radar/">전체 일정 앱 →</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="kicker">2027 MARATHON SEASON</span>
+    <h1>2027 마라톤, <em>접수 시점</em>을 놓치지 않는 것이 절반입니다</h1>
+    <p class="lead">
+      마라톤 레이더는 2027년 <b>국내 메이저 10개 대회</b>와 <b>해외 8대 메이저(Abbott WMM)</b>의 대회일·접수 기간·코스 특성을
+      한곳에 정리한 무료 정보 서비스입니다. 선착순 대회는 접수 첫날에 정원이 차고, 추첨 대회는 반년 전에 명단이 정해집니다.
+      이 페이지에서 2027 시즌 전체 흐름과 접수 전에 확인해야 할 것들을 먼저 살펴보고, 전체 일정은 필터·검색이 가능한
+      웹앱에서 확인하세요.
     </p>
-    <a class="cta" href="https://gazuang10.github.io/marathon-radar/">마라톤 일정 보기 →</a>
-    <p class="links">
-      <a href="https://gazuang10.github.io/marathon-radar/privacy.html">개인정보처리방침</a>
-      <span>·</span>
+    <div class="cta-row">
+      <a class="btn btn--primary" href="https://gazuang10.github.io/marathon-radar/">전체 2027 일정 보기 →</a>
+      <a class="btn btn--ghost" href="#schedule">일정 요약표 먼저 보기</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>18</b><span>수록 대회 (국내 10 · 해외 8)</span></div>
+      <div class="stat"><b>10</b><span>국내 메이저 대회</span></div>
+      <div class="stat"><b>8</b><span>해외 8대 메이저</span></div>
+      <div class="stat"><b>무료</b><span>회원가입 없는 웹 정보</span></div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <h2>마라톤 레이더가 하는 일</h2>
+    <p class="sub">일정을 모아 두는 것만으로는 부족합니다. 신청 가능한지, 언제 닫히는지, 코스가 어떤 성격인지까지 같이 봐야 합니다.</p>
+    <div class="card">
+      <h3>대회일과 접수 D-day를 한 화면에</h3>
+      <p>
+        대회일만 정리한 달력은 접수 시점을 놓치게 합니다. 마라톤 레이더는 각 대회의 <b>접수 시작일·마감일</b>을 함께 보관하고,
+        오늘 날짜를 기준으로 <b>접수중 / 접수임박(14일 내) / 접수예정 / 마감 / 일정 미발표</b>를 다시 계산해 보여 줍니다.
+        선착순으로 조기 마감된 대회, 취소분 추가 접수가 열린 대회, 추첨 결과 발표일과 결제 마감일처럼 날짜가 여러 개인 대회도
+        한 카드에서 확인할 수 있습니다.
+      </p>
+      <h3 style="margin-top:14px">코스 성격까지 표시합니다</h3>
+      <p>
+        같은 풀코스라도 강변 자전거도로를 달리는 코스와 도심 차로를 완전히 통제하는 코스는 기록과 난이도가 다릅니다.
+        공식 코스 안내·코스맵·러너 후기로 확인된 대회에 <b>🚲 자전거도로 포함</b> / <b>🏙️ 일반 도로</b> 표시를 붙이고,
+        코스가 아직 공개되지 않은 대회는 추측하지 않고 <b>❔ 코스 미확인</b>으로 남겨 둡니다.
+      </p>
+      <h3 style="margin-top:14px">러너가 직접 남기는 별점과 리뷰</h3>
+      <p>
+        대회를 뛰어 본 러너가 남긴 별점(1~5점)과 한줄평을 평균으로 보여 줍니다. 운영자가 점수를 매기는 방식이 아니라,
+        방문자가 작성한 리뷰만 모아 표시합니다.
+      </p>
+    </div>
+  </section>
+
+  <section class="block" id="schedule">
+    <h2>2027 국내·해외 주요 마라톤 일정 요약</h2>
+    <p class="sub">2026년 12월 10일 확인 기준입니다. 접수 상태는 오늘 날짜로 계산되며, 주최 측 공지에 따라 바뀔 수 있습니다.</p>
+    <div class="table-scroll">
+      <table class="schedule">
+        <caption class="note" style="caption-side:bottom;text-align:left;padding:8px 12px">표가 잘릴 때는 좌우로 밀어서 확인하세요. 전체 카드·필터·상세 정보는 <a href="https://gazuang10.github.io/marathon-radar/">일정 앱</a>에서 볼 수 있습니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">대회</th>
+            <th scope="col">대회일</th>
+            <th scope="col">종목</th>
+            <th scope="col">코스</th>
+            <th scope="col">접수 현황</th>
+            <th scope="col">상태</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><b>고구려마라톤</b><br><span class="tbl-sub">서울 · 국내 주요</span></td><td>2027.02.21 (일)</td><td>풀코스·32K·하프·10km</td><td><span class="tbl-bike">🚲 자전거도로 포함</span></td><td>풀코스·32K·하프·10km 일반 접수 진행 중 · 1.22(금) 17:00 마감 (D-43)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+          <tr><td><b>대구마라톤</b><br><span class="tbl-sub">대구 · 골드라벨</span></td><td>2027.02.28 (일)</td><td>풀코스·10km·5km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>10km·5km 2차 접수 마감 · 12.01(화) 종료</td><td><span class="status-pill st-closed">마감</span></td></tr>
+          <tr><td><b>도쿄마라톤</b><br><span class="tbl-sub">도쿄 · 메이저</span></td><td>2027.03.07 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>일반 추첨 마감 · 자선/여행사 엔트리만 가능</td><td><span class="status-pill st-closed">마감</span></td></tr>
+          <tr><td><b>서울마라톤</b><br><span class="tbl-sub">서울 · 플래티넘라벨</span></td><td>2027.03.21 (일)</td><td>풀코스·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>-</td><td><span class="status-pill st-closed">마감</span></td></tr>
+          <tr><td><b>춘천 소양강마라톤</b><br><span class="tbl-sub">춘천 · 국내 주요</span></td><td>2027.03.27 (토)</td><td>10km·5km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>10km·5km 접수 진행 중 · 2.12(금) 18:00 마감 (D-64)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+          <tr><td><b>합천벚꽃마라톤</b><br><span class="tbl-sub">합천 · 국내 주요</span></td><td>2027.03.28 (일)</td><td>풀코스·하프·10km·5km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>10km·5km 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+          <tr><td><b>인천 K-마라톤</b><br><span class="tbl-sub">인천 · 국내 주요</span></td><td>2027.04.11 (일)</td><td>풀코스·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>추가 접수 진행 중 · 마감일 미공개</td><td><span class="status-pill st-open">접수중</span></td></tr>
+          <tr><td><b>보스턴마라톤</b><br><span class="tbl-sub">보스턴 · 메이저</span></td><td>2027.04.19 (월)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>기준기록(BQ) 접수 마감</td><td><span class="status-pill st-closed">마감</span></td></tr>
+          <tr><td><b>런던마라톤</b><br><span class="tbl-sub">런던 · 메이저</span></td><td>2027.04.24 (토)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>일반 추첨 마감 · 자선 엔트리 가능</td><td><span class="status-pill st-closed">마감</span></td></tr>
+          <tr><td><b>케이프타운마라톤</b><br><span class="tbl-sub">케이프타운 · 메이저</span></td><td>2027.05.23 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>추첨 마감</td><td><span class="status-pill st-closed">마감</span></td></tr>
+          <tr><td><b>시드니마라톤</b><br><span class="tbl-sub">시드니 · 메이저</span></td><td>2027.08.29 (일)</td><td>풀코스</td><td><span class="tbl-bike">🚲 자전거도로 포함</span></td><td>추첨 마감</td><td><span class="status-pill st-closed">마감</span></td></tr>
+          <tr><td><b>베를린마라톤</b><br><span class="tbl-sub">베를린 · 메이저</span></td><td>2027.09.26 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>추첨 마감 · 결과 12.03 발송</td><td><span class="status-pill st-closed">마감</span></td></tr>
+          <tr><td><b>시카고마라톤</b><br><span class="tbl-sub">시카고 · 메이저</span></td><td>2027.10.10 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>추첨 마감 · 결과 12.08~09 발송</td><td><span class="status-pill st-closed">마감</span></td></tr>
+          <tr><td><b>뉴욕마라톤</b><br><span class="tbl-sub">뉴욕 · 메이저</span></td><td>2027.11.07 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>풀코스 일반 추첨 접수 · 2.03(수) 00:00 시작 (D-55)</td><td><span class="status-pill st-upcoming">접수예정</span></td></tr>
+          <tr><td><b>경주국제마라톤</b><br><span class="tbl-sub">경주 · 국내 주요</span></td><td>미발표</td><td>풀코스·하프</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>2027 일정 미발표 · 예년 10월 중순 예정 · 접수 접수 보통 5월</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
+          <tr><td><b>춘천마라톤</b><br><span class="tbl-sub">춘천 · 국내 주요</span></td><td>미발표</td><td>풀코스·하프·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>2027 일정 미발표 · 예년 10월 말 예정 · 접수 접수 보통 6~7월</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
+          <tr><td><b>JTBC 서울마라톤</b><br><span class="tbl-sub">서울 · 국내 주요</span></td><td>미발표</td><td>풀코스·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>2027 일정 미발표 · 예년 11월 초 예정 · 접수 접수 보통 4월 추첨</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
+          <tr><td><b>서울하프마라톤</b><br><span class="tbl-sub">서울 · 국내 주요</span></td><td>미발표</td><td>하프·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>2027 일정 미발표 · 예년 4월 말 예정 · 접수 접수 보통 12월 중순</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="block" id="months">
+    <h2>월별로 보는 2027 시즌 흐름</h2>
+    <p class="sub">국내 봄 시즌은 2월 말~4월, 해외 메이저는 3월부터 11월까지 이어집니다. 시즌을 어떻게 나눠 뛸지 계획할 때 참고하세요.</p>
+    <div class="month-grid">
+      <div class="month"><b>2월</b><span>고구려마라톤(2/21) · 대구마라톤(2/28). 겨울 마스터즈 대회와 골드라벨 대회로 시즌 시작.</span></div>
+      <div class="month"><b>3월</b><span>도쿄(3/7) · 서울·동아(3/21) · 춘천 소양강(3/27) · 합천벚꽃(3/28). 국내 봄 시즌이 가장 몰리는 달.</span></div>
+      <div class="month"><b>4월</b><span>인천 K(4/11) · 보스턴(4/19) · 런던(4/24~25). 국내 마무리와 해외 메이저가 겹칩니다.</span></div>
+      <div class="month"><b>5월</b><span>케이프타운(5/23). 남반구 가을 시즌 메이저.</span></div>
+      <div class="month"><b>8월</b><span>시드니(8/29). 하버브리지·오페라하우스를 지나는 코스.</span></div>
+      <div class="month"><b>9월</b><span>베를린(9/26). 평지 코스로 기록 단축에 유리한 대회.</span></div>
+      <div class="month"><b>10월</b><span>시카고(10/10). 평탄한 도심 순환 코스. 경주국제·춘천마라톤도 예년 10월 개최.</span></div>
+      <div class="month"><b>11월</b><span>뉴욕(11/7). 5개 자치구를 달리는 시즌 피날레. JTBC 서울마라톤도 예년 11월 초.</span></div>
+    </div>
+  </section>
+
+  <section class="block" id="strategy">
+    <h2>접수 전에 알아 두면 좋은 것들</h2>
+    <p class="sub">대회마다 접수 방식이 다릅니다. 같은 '접수'라도 준비물과 성공 확률이 완전히 달라집니다.</p>
+
+    <div class="card">
+      <h3>1) 선착순 대회 — 오픈 시각이 곧 마감 시각</h3>
+      <p>
+        합천벚꽃마라톤은 풀·하프 접수가 첫날 09:03에 마감됐고, 춘천 소양강마라톤은 08:00에 열어 선착순 3,000명을 받습니다.
+        선착순 대회는 <b>신청과 동시에 결제</b>하거나 <b>입금 확인 순</b>으로 확정되는 경우가 많아, 신청만 해 두고 결제를 미루면
+        순번이 밀립니다. 접수 사이트 회원가입·본인인증·카드 등록은 오픈 전날 미리 끝내 두는 것이 안전합니다.
+      </p>
+      <h3 style="margin-top:14px">2) 추첨 대회 — 결과 발표일과 결제 마감일을 함께 챙기기</h3>
+      <p>
+        베를린은 추첨 결과 발표 뒤 당첨자에게 참가비가 자동 청구되고, 시카고는 결과 발표 후 정해진 시각까지 직접 결제해야
+        참가가 확정됩니다. 당첨 메일을 놓치면 자리가 그대로 사라지므로, 추첨 신청할 때 <b>결과 발표일과 결제 마감일을
+        캘린더에 함께 등록</b>해 두는 편이 좋습니다. 뉴욕 2027은 2월 3일~24일(미국 동부시간) 추첨 접수, 3월 3일 결과 발표입니다.
+      </p>
+      <h3 style="margin-top:14px">3) 2차·추가 접수 — 취소분에서 나오는 마지막 자리</h3>
+      <p>
+        대구마라톤과 인천 K-마라톤처럼 정규 접수가 끝난 뒤 취소·미입금분을 다시 푸는 대회가 있습니다. 추가 접수는
+        마감일이 공개되지 않고 환불이 되지 않는 경우가 많아, 일정이 확실할 때만 신청하는 것이 좋습니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>해외 8대 메이저에 참가하는 네 가지 길</h3>
+      <ul>
+        <li><b>일반 추첨</b> — 가장 저렴하지만 확률이 낮습니다. 2027 시즌은 도쿄·런던·케이프타운·시드니·베를린·시카고 추첨이 이미 마감됐습니다.</li>
+        <li><b>기록 자격</b> — 보스턴은 나이·성별별 기준 기록(BQ)을 넘겨야 신청할 수 있고, 기준을 넘겨도 신청이 몰리면 더 빠른 기록 순으로 잘립니다. 뉴욕도 Time Qualifiers 제도로 보장 엔트리를 신청할 수 있습니다.</li>
+        <li><b>자선 엔트리</b> — 도쿄·런던 등은 추첨 이후에도 자선 단체를 통해 참가 자리를 얻을 수 있습니다. 최소 모금액이 정해져 있어 참가비보다 큰 비용이 듭니다.</li>
+        <li><b>공식 여행사 패키지·버추얼 참가</b> — 항공·숙박이 묶인 공식 상품으로 확정 자리를 살 수 있고, 도쿄처럼 버추얼 마라톤 완주자에게 다음 해 출주권 추첨 기회를 주는 대회도 있습니다.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="guide">
+    <h2>코스 선택과 대회 준비</h2>
+    <div class="card">
+      <h3>기록을 노린다면 코스부터 보세요</h3>
+      <p>
+        베를린·시카고·대구는 평지 도심 코스로 알려져 있고, 서울은 광화문에서 잠실로 이어지는 도심 도로를 완전히 통제합니다.
+        반대로 우이천·중랑천 자전거도로를 지나는 고구려마라톤처럼 자전거도로가 섞인 코스는 노면 폭이 좁고 보행자·자전거와
+        마주칠 수 있어 첫 풀코스나 기록 도전에는 불리할 수 있습니다. 보스턴은 후반 내리막과 업힐이 반복되고,
+        케이프타운·시드니는 남반구라 5월·8월이 각각 가을·겨울 시즌입니다.
+      </p>
+      <h3 style="margin-top:14px">접수 전 체크리스트</h3>
+      <ul>
+        <li>공식 홈페이지 <b>모집 요강</b>에서 종목·참가비·정원·자격 요건 확인</li>
+        <li>접수 오픈·마감 시각을 <b>한국시간 기준</b>으로 캘린더에 등록 (해외 대회는 시차 주의)</li>
+        <li>결제 수단과 접수 대행 사이트 계정 미리 준비</li>
+        <li>기록증·건강진단서 등 제출 서류의 <b>제출 기한</b> 확인 (예: 인천 K 풀코스는 하프 2시간 20분 또는 풀 5시간 이내 공식 기록증)</li>
+        <li>환불 규정과 취소 마감일 확인 — 접수 마감 후에는 환불이 어려운 대회가 많습니다</li>
+        <li>숙소·교통편은 출발 지점이 공지된 뒤 확정</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="use">
+    <h2>마라톤 레이더 이용 방법</h2>
+    <div class="card">
+      <p>
+        전체 일정 앱(<a href="https://gazuang10.github.io/marathon-radar/">마라톤 레이더</a>)은 회원가입 없이 열리는 웹앱입니다.
+        지역(국내/해외)·접수 상태·종목으로 걸러 보고, 대회명·도시로 검색할 수 있습니다.
+        각 대회 카드를 누르면 참가비·접수 일정·체크 포인트·공식 홈페이지 링크가 담긴 상세 화면이 열리고,
+        대회일을 구글 캘린더에 추가하거나 .ics 파일로 저장할 수 있습니다. 접수 시작일은 30분 전 알림이 붙은 일정으로 저장됩니다.
+        휴대폰 브라우저 메뉴에서 <b>홈 화면에 추가</b>를 누르면 앱처럼 열립니다.
+      </p>
+      <p class="note">
+        마라톤 레이더는 각 대회 주최 기관과 무관한 정보 정리 서비스입니다. 접수 일정·참가비·코스는 주최 측 사정으로 바뀔 수 있으니
+        신청 전 반드시 대회 공식 홈페이지에서 최종 확인하세요. 일정 데이터 기준일은 2026년 12월 10일입니다.
+      </p>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <h2>자주 묻는 질문</h2>
+    <div class="card">
+      <dl class="faq">
+        <dt>Q. 이 사이트는 무료인가요?</dt>
+        <dd>네. 회원가입 없이 모든 일정과 접수 현황을 볼 수 있고, 유료 기능이 없습니다. 운영 비용은 사이트에 표시되는 광고로 충당합니다.</dd>
+        <dt>Q. 접수 상태는 어떻게 계산하나요?</dt>
+        <dd>오늘 날짜와 접수 시작일·마감일을 비교해 접수중 / 접수임박(14일 내) / 접수예정 / 마감 / 일정 미발표로 표시합니다. 주최 측이 기간을 바꾸면 공지 확인 후 데이터를 갱신합니다.</dd>
+        <dt>Q. 이미 마감된 대회에 참가할 방법이 있나요?</dt>
+        <dd>국내 대회는 취소·미입금분 추가 접수, 해외 메이저는 자선 엔트리·공식 여행사 패키지·기록 자격·버추얼 참가 같은 경로가 남아 있습니다. 대회별 공식 홈페이지에서 확인하세요.</dd>
+        <dt>Q. 2027 일정이 아직 안 나온 대회도 있나요?</dt>
+        <dd>경주국제마라톤·춘천마라톤·JTBC 서울마라톤·서울하프마라톤은 2027 일정이 아직 발표되지 않았습니다. '일정 미발표'로 표시하고, 공식 발표가 나오면 반영합니다.</dd>
+        <dt>Q. 리뷰와 별점은 누가 작성하나요?</dt>
+        <dd>대회를 뛰어 본 방문자가 직접 작성한 별점과 한줄평입니다. 운영자가 임의로 점수를 넣지 않습니다.</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p class="foot-brand">마라톤 레이더 — 2027 마라톤 일정·접수 정보</p>
+    <p>일정 기준일 2026-12-10 · 접수 상태는 오늘 날짜로 자동 계산됩니다.</p>
+    <p class="note">본 사이트는 대회 주최 기관과 무관하며, 접수 일정·참가비는 주최 측 공지가 우선합니다.</p>
+    <p>
+      <a href="https://gazuang10.github.io/marathon-radar/">전체 일정 앱</a> ·
+      <a href="https://gazuang10.github.io/privacy.html">개인정보처리방침</a> ·
       <a href="https://github.com/gazuang10/marathon-radar/issues">문의</a>
     </p>
   </div>
+</footer>
+
 </body>
 </html>
