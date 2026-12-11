@@ -6,8 +6,8 @@
 <title>마라톤 레이더 — 2027 국내·해외 마라톤 일정과 접수 D-day 가이드</title>
 <meta name="naver-site-verification" content="662d04444f77c3cfa500f737128cc85534df805a" />
 <meta name="google-site-verification" content="b-VzlLJyf904FqrSCo1pvnyfzc57-Qg1Xrjz4W_Jf70" />
-<meta name="description" content="2027년 국내 메이저 마라톤 10개 대회와 해외 8대 메이저(Abbott WMM)의 대회일·접수 기간·코스 특성을 정리한 마라톤 레이더. 선착순·추첨 접수 전략, 해외 메이저 참가 방법, 접수 전 체크리스트까지 한 페이지에 담았습니다.">
-<meta name="keywords" content="2027 마라톤 일정, 마라톤 접수, 서울마라톤, 대구마라톤, 합천벚꽃마라톤, 춘천마라톤, 인천 K마라톤, 고구려마라톤, 세계 8대 마라톤, Abbott World Marathon Majors, 보스턴마라톤, 뉴욕마라톤, 베를린마라톤">
+<meta name="description" content="2027년 국내 마라톤 47개 대회(서울·대구·수원국제하프·태화강·밀양아리랑·여수해양·전마협 지역 대회)와 해외 8대 메이저(Abbott WMM)의 대회일·접수 기간·코스 특성을 정리한 마라톤 레이더. 선착순·추첨 접수 전략과 접수 전 체크리스트까지 한 페이지에 담았습니다.">
+<meta name="keywords" content="2027 마라톤 일정, 국내 마라톤 일정, 지역 마라톤, 전마협 마라톤, 수원국제하프마라톤, 태화강 국제마라톤, 밀양아리랑마라톤, 여수해양마라톤, 정읍동학마라톤, 영주소백산마라톤, 서울마라톤, 대구마라톤, 합천벚꽃마라톤, 세계 8대 마라톤, Abbott World Marathon Majors">
 <meta name="author" content="마라톤 레이더">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0a0c10">
@@ -16,12 +16,12 @@
 <meta property="og:site_name" content="마라톤 레이더">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="마라톤 레이더 — 2027 국내·해외 마라톤 일정과 접수 가이드">
-<meta property="og:description" content="2027 국내 메이저 10개 대회 + 해외 8대 메이저 일정·접수 현황과 접수 전략을 한 페이지에. 전체 일정은 무료 웹앱에서 필터·검색으로 확인하세요.">
+<meta property="og:description" content="2027 국내 마라톤 47개 대회 + 해외 8대 메이저 일정·접수 현황을 첫 화면부터 표로. 필터·검색·코스 정보는 무료 웹앱에서 확인하세요.">
 <meta property="og:url" content="https://gazuang10.github.io/">
 <meta property="og:image" content="https://gazuang10.github.io/marathon-radar/icon-512.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="마라톤 레이더 — 2027 마라톤 일정·접수 가이드">
-<meta name="twitter:description" content="2027 국내·해외 마라톤 18개 대회 일정과 접수 현황, 접수 전략과 체크리스트.">
+<meta name="twitter:description" content="2027 국내·해외 마라톤 55개 대회 일정과 접수 현황, 접수 전략과 체크리스트.">
 <meta name="twitter:image" content="https://gazuang10.github.io/marathon-radar/icon-512.png">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6558413922757166"
      crossorigin="anonymous"></script>
@@ -34,7 +34,7 @@
   "name": "마라톤 레이더",
   "alternateName": "Marathon Radar",
   "url": "https://gazuang10.github.io/",
-  "description": "2027년 국내 메이저 마라톤과 해외 8대 메이저의 일정·접수 기간·코스 특성을 정리한 러너용 정보 사이트",
+  "description": "2027년 국내 47개 마라톤 대회와 해외 8대 메이저의 일정·접수 기간·코스 특성을 정리한 러너용 정보 사이트",
   "inLanguage": "ko-KR",
   "publisher": {
     "@type": "Organization",
@@ -57,7 +57,7 @@
     --accent-text: #c9ff3d;
     --accent-soft: rgba(201, 255, 61, 0.12);
     --radius: 16px;
-    --maxw: 880px;
+    --maxw: 1120px;
     color-scheme: dark;
   }
   @media (prefers-color-scheme: light) {
@@ -236,6 +236,49 @@
   footer.site a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
   footer.site a:hover { color: var(--text); }
   .note { font-size: 11px; color: var(--muted); opacity: 0.85; line-height: 1.6; }
+
+  /* ── PC 넓은 화면 ─────────────────────────────── */
+  @media (min-width: 900px) {
+    main { padding: 26px 0 10px; }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 6px 36px;
+      align-items: start;
+    }
+    .hero > .kicker, .hero > h1, .hero > .lead, .hero > .cta-row { grid-column: 1; }
+    .hero h1 { font-size: clamp(28px, 3.1vw, 38px); margin-bottom: 10px; }
+    .hero p.lead { margin-bottom: 14px; }
+    .hero .stats {
+      grid-column: 2;
+      grid-row: 1 / span 4;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 4px 0 0;
+      align-content: start;
+    }
+    .hero .stat { flex: none; }
+    .stat b { font-size: 24px; }
+
+    section.block { margin: 30px 0; }
+    section.block > h2 { font-size: 22px; }
+    section.block > p.sub { font-size: 13px; }
+
+    .table-scroll { border-radius: 18px; }
+    table.schedule { min-width: 860px; }
+    table.schedule th, table.schedule td { padding: 11px 14px; font-size: 12.5px; }
+    table.schedule th { font-size: 11px; }
+    table.schedule tbody tr:hover { background: color-mix(in srgb, var(--surface-2) 70%, transparent); }
+    table.schedule td b { font-size: 13px; }
+
+    .month-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+    .card { padding: 20px 22px; }
+    .card p, .card li { font-size: 13.5px; }
+    .faq dt { font-size: 14px; }
+    .faq dd { font-size: 13.5px; }
+    .cta-row .btn { padding: 12px 22px; }
+  }
 </style>
 </head>
 <body>
@@ -264,21 +307,104 @@
     <span class="kicker">2027 MARATHON SEASON</span>
     <h1>2027 마라톤, <em>접수 시점</em>을 놓치지 않는 것이 절반입니다</h1>
     <p class="lead">
-      마라톤 레이더는 2027년 <b>국내 메이저 10개 대회</b>와 <b>해외 8대 메이저(Abbott WMM)</b>의 대회일·접수 기간·코스 특성을
+      마라톤 레이더는 2027년 <b>국내 47개 대회</b>(메이저부터 지역·전마협 대회까지)와 <b>해외 8대 메이저(Abbott WMM)</b>의 대회일·접수 기간·코스 특성을
       한곳에 정리한 무료 정보 서비스입니다. 선착순 대회는 접수 첫날에 정원이 차고, 추첨 대회는 반년 전에 명단이 정해집니다.
       이 페이지에서 2027 시즌 전체 흐름과 접수 전에 확인해야 할 것들을 먼저 살펴보고, 전체 일정은 필터·검색이 가능한
       웹앱에서 확인하세요.
     </p>
     <div class="cta-row">
       <a class="btn btn--primary" href="https://gazuang10.github.io/marathon-radar/">전체 2027 일정 보기 →</a>
-      <a class="btn btn--ghost" href="#schedule">일정 요약표 먼저 보기</a>
+      <a class="btn btn--ghost" href="#schedule">2027 일정표 바로 보기</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>18</b><span>수록 대회 (국내 10 · 해외 8)</span></div>
-      <div class="stat"><b>10</b><span>국내 메이저 대회</span></div>
+      <div class="stat"><b>55</b><span>수록 대회 (국내 47 · 해외 8)</span></div>
+      <div class="stat"><b>47</b><span>국내 대회 (지역·전마협 포함)</span></div>
       <div class="stat"><b>8</b><span>해외 8대 메이저</span></div>
       <div class="stat"><b>무료</b><span>회원가입 없는 웹 정보</span></div>
     </div>
+  </section>
+
+  <section class="block" id="schedule">
+    <h2>2027 국내·해외 마라톤 일정 55개 대회</h2>
+    <p class="sub">2026년 12월 11일 확인 기준 · 국내 47개(메이저·지역·전마협 대회) + 해외 8대 메이저. 접수 상태는 오늘 날짜로 계산되며, 주최 측 공지에 따라 바뀔 수 있습니다.</p>
+    <div class="table-scroll">
+      <table class="schedule">
+        <caption class="note" style="caption-side:bottom;text-align:left;padding:8px 12px">표가 잘릴 때는 좌우로 밀어서 확인하세요. 대회별 참가비·접수 일정·코스·리뷰는 <a href="https://gazuang10.github.io/marathon-radar/">일정 앱</a>에서 카드로 볼 수 있습니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">대회</th>
+            <th scope="col">대회일</th>
+            <th scope="col">종목</th>
+            <th scope="col">코스</th>
+            <th scope="col">접수 현황</th>
+            <th scope="col">상태</th>
+          </tr>
+        </thead>
+        <tbody>
+<tr><td><b>여수해양마라톤</b><br><span class="tbl-sub">여수 · 국내 주요</span></td><td>2027.01.10 (일)</td><td>풀코스·하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>풀코스·하프·10km·5km 접수 진행 중 · 12.18(금) 23:59 마감 (D-7)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>전마협 새해 동계</b><br><span class="tbl-sub">금산 · 전마협</span></td><td>2027.01.10 (일)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>북극곰 마라톤</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.01.23 (토)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 1.17(일) 23:59 마감 (D-37)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>평창 대관령 알몸</b><br><span class="tbl-sub">평창 · 지역 대회</span></td><td>2027.01.31 (일)</td><td>10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>10km·5km 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>고흥 누리호</b><br><span class="tbl-sub">고흥 · 전마협</span></td><td>2027.02.13 (토)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>초코런</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.02.14 (일)</td><td>10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>10km·5km 접수 진행 중 · 1.27(수) 12:00 마감 (D-47)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>밀양아리랑마라톤</b><br><span class="tbl-sub">밀양 · 국내 주요</span></td><td>2027.02.20 (토)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 1.10(일) 23:59 마감 (D-30)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>고구려마라톤</b><br><span class="tbl-sub">서울 · 국내 주요</span></td><td>2027.02.21 (일)</td><td>풀코스·32K·하프·10km</td><td><span class="tbl-bike">🚲 자전거도로 포함</span></td><td>풀코스·32K·하프·10km 일반 접수 진행 중 · 1.22(금) 17:00 마감 (D-42)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>청주 무심천 (일)</b><br><span class="tbl-sub">청주 · 전마협</span></td><td>2027.02.21 (일)</td><td>풀코스·하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>풀코스·하프·10km·5km 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>희망드림 동계</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.02.27 (토)</td><td>하프·32K·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·32K·10km·5km 접수 진행 중 · 1.10(일) 23:59 마감 (D-30)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>대구마라톤</b><br><span class="tbl-sub">대구 · 골드라벨</span></td><td>2027.02.28 (일)</td><td>풀코스·10km·5km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>10km·5km 2차 접수 마감 · 12.01(화) 종료</td><td><span class="status-pill st-closed">마감</span></td></tr>
+<tr><td><b>정읍동학마라톤</b><br><span class="tbl-sub">정읍 · 국내 주요</span></td><td>2027.02.28 (일)</td><td>풀코스·30K·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>풀코스·30K·10km·5km 접수 진행 중 · 1.20(수) 23:59 마감 (D-40)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>경기수원국제하프</b><br><span class="tbl-sub">수원 · 국내 주요</span></td><td>2027.02.28 (일)</td><td>하프(마감)·10km·5km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>10km·5km 접수 진행 중 · 마감일 미정 · 하프 마감</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>산불조심 한국서울</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.02.28 (일)</td><td>풀코스·하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>풀코스·하프·10km·5km 접수 진행 중 · 1.31(일) 23:59 마감 (D-51)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>머니투데이 삼일절</b><br><span class="tbl-sub">서울 · 국내 주요</span></td><td>2027.03.01 (월)</td><td>풀코스·하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>풀코스·하프·10km·5km 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>안양천 새봄맞이</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.03.06 (토)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 2.28(일) 23:59 마감 (D-79)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>안중근 평화 마라톤</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.03.07 (일)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 2.28(일) 23:59 마감 (D-79)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>무주 반딧불</b><br><span class="tbl-sub">무주 · 전마협</span></td><td>2027.03.07 (일)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>부천국제 10km</b><br><span class="tbl-sub">부천 · 국내 주요</span></td><td>2027.03.07 (일)</td><td>10km·3.5K</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>10km·3.5K 접수 진행 중 · 1.06(수) 16:00 마감 (D-26)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>도쿄마라톤</b><br><span class="tbl-sub">도쿄 · 메이저</span></td><td>2027.03.07 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>일반 추첨 마감 · 자선/여행사 엔트리만 가능</td><td><span class="status-pill st-closed">마감</span></td></tr>
+<tr><td><b>금산 인삼 웰빙</b><br><span class="tbl-sub">금산 · 전마협</span></td><td>2027.03.13 (토)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>부산 다대포</b><br><span class="tbl-sub">부산 · 국내 주요</span></td><td>2027.03.14 (일)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 추가 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>이천 도자기</b><br><span class="tbl-sub">이천 · 국내 주요</span></td><td>2027.03.14 (일)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 1.05(화) 23:59 마감 (D-25)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>청춘레이스</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.03.14 (일)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 3.07(일) 23:59 마감 (D-86)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>성주참외마라톤</b><br><span class="tbl-sub">성주 · 지역 대회</span></td><td>2027.03.14 (일)</td><td>하프·30K·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>2026.12 접수 예정 · 시작일 공지 전</td><td><span class="status-pill st-upcoming">접수예정</span></td></tr>
+<tr><td><b>서울마라톤</b><br><span class="tbl-sub">서울 · 플래티넘라벨</span></td><td>2027.03.21 (일)</td><td>풀코스·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>본접수 마감 · 취소 11.30 종료</td><td><span class="status-pill st-closed">마감</span></td></tr>
+<tr><td><b>춘천 소양강마라톤</b><br><span class="tbl-sub">춘천 · 국내 주요</span></td><td>2027.03.27 (토)</td><td>10km·5km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>10km·5km 접수 진행 중 · 2.12(금) 18:00 마감 (D-63)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>김대중 평화 마라톤</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.03.27 (토)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 3.21(일) 23:59 마감 (D-100)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>태화강 국제마라톤</b><br><span class="tbl-sub">울산 · 국내 주요</span></td><td>2027.03.27 (토)</td><td>풀코스·하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>풀코스·하프·10km·5km 접수 · 1.01(금) 00:00 시작 (D-21)</td><td><span class="status-pill st-upcoming">접수예정</span></td></tr>
+<tr><td><b>합천벚꽃마라톤</b><br><span class="tbl-sub">합천 · 국내 주요</span></td><td>2027.03.28 (일)</td><td>풀코스(마감)·하프(마감)·10km·5km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>10km·5km 접수 진행 중 · 마감일 미정 · 풀코스·하프 마감</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>영광 광풍 마라톤</b><br><span class="tbl-sub">영광 · 지역 대회</span></td><td>2027.03.28 (일)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 12.31(목) 23:59 마감 (D-20)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>버닝런</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.04.03 (토)</td><td>10km·7K·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>10km·7K·5km 접수 · 1.04(월) 10:00 시작 (D-24)</td><td><span class="status-pill st-upcoming">접수예정</span></td></tr>
+<tr><td><b>영주소백산마라톤</b><br><span class="tbl-sub">영주 · 국내 주요</span></td><td>2027.04.04 (일)</td><td>풀코스·하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>풀코스·하프·10km·5km 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>월드런 마라톤 페스타</b><br><span class="tbl-sub">금산 · 전마협</span></td><td>2027.04.10 (토)</td><td>풀코스·하프·10km·4K</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>풀코스·하프·10km·4K 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>성남 런 페스티벌</b><br><span class="tbl-sub">성남 · 지역 대회</span></td><td>2027.04.10 (토)</td><td>10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>10km·5km 접수 · 12.22(화) 00:00 시작 (D-11)</td><td><span class="status-pill st-soon">접수임박</span></td></tr>
+<tr><td><b>인천 K-마라톤</b><br><span class="tbl-sub">인천 · 국내 주요</span></td><td>2027.04.11 (일)</td><td>풀코스·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>추가 접수 진행 중 · 마감일 미공개</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>안양천 벚꽃 마라톤</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.04.11 (일)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 4.04(일) 23:59 마감 (D-114)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>오션뷰 기장바다</b><br><span class="tbl-sub">부산 · 국내 주요</span></td><td>2027.04.18 (일)</td><td>하프·10km·3K</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·3K 접수 진행 중 · 마감일 미정</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>나눔 레이스 인 용인</b><br><span class="tbl-sub">용인 · 지역 대회</span></td><td>2027.04.18 (일)</td><td>15K·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>15K·10km·5km 접수 진행 중 · 12.15(화) 23:59 마감 (D-4)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>보스턴마라톤</b><br><span class="tbl-sub">보스턴 · 메이저</span></td><td>2027.04.19 (월)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>기준기록(BQ) 접수 마감</td><td><span class="status-pill st-closed">마감</span></td></tr>
+<tr><td><b>런던마라톤</b><br><span class="tbl-sub">런던 · 메이저</span></td><td>2027.04.24 (토)~4.25(일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>일반 추첨 마감 · 자선 엔트리 가능</td><td><span class="status-pill st-closed">마감</span></td></tr>
+<tr><td><b>통일기원포항마라톤</b><br><span class="tbl-sub">포항 · 국내 주요</span></td><td>2027.04.25 (일)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 · 12.17(목) 00:00 시작 (D-6)</td><td><span class="status-pill st-soon">접수임박</span></td></tr>
+<tr><td><b>서울시민마라톤</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.05.16 (일)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 · 1.18(월) 00:00 시작 (D-38)</td><td><span class="status-pill st-upcoming">접수예정</span></td></tr>
+<tr><td><b>안양천 장미꽃</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.05.22 (토)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 5.16(일) 23:59 마감 (D-156)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>마스터즈 하프</b><br><span class="tbl-sub">서울 · 지역 대회</span></td><td>2027.05.23 (일)</td><td>하프·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km·5km 접수 진행 중 · 5.16(일) 23:59 마감 (D-156)</td><td><span class="status-pill st-open">접수중</span></td></tr>
+<tr><td><b>케이프타운마라톤</b><br><span class="tbl-sub">케이프타운 · 메이저</span></td><td>2027.05.23 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>추첨 마감</td><td><span class="status-pill st-closed">마감</span></td></tr>
+<tr><td><b>시드니마라톤</b><br><span class="tbl-sub">시드니 · 메이저</span></td><td>2027.08.29 (일)</td><td>풀코스</td><td><span class="tbl-bike">🚲 자전거도로 포함</span></td><td>추첨 마감</td><td><span class="status-pill st-closed">마감</span></td></tr>
+<tr><td><b>베를린마라톤</b><br><span class="tbl-sub">베를린 · 메이저</span></td><td>2027.09.26 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>추첨 마감 · 결과 12.03 발송</td><td><span class="status-pill st-closed">마감</span></td></tr>
+<tr><td><b>시카고마라톤</b><br><span class="tbl-sub">시카고 · 메이저</span></td><td>2027.10.10 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>추첨 마감 · 결과 12.08~09 발송</td><td><span class="status-pill st-closed">마감</span></td></tr>
+<tr><td><b>경포마라톤</b><br><span class="tbl-sub">강릉 · 국내 주요</span></td><td>2027.10.16 (토)</td><td>하프·10km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>하프·10km 접수 · 6.14(월) 10:00 시작 (D-185)</td><td><span class="status-pill st-upcoming">접수예정</span></td></tr>
+<tr><td><b>뉴욕마라톤</b><br><span class="tbl-sub">뉴욕 · 메이저</span></td><td>2027.11.07 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>풀코스 일반 추첨 접수 · 2.03(수) 00:00 시작 (D-54)</td><td><span class="status-pill st-upcoming">접수예정</span></td></tr>
+<tr><td><b>경주국제마라톤</b><br><span class="tbl-sub">경주 · 국내 주요</span></td><td>미발표</td><td>풀코스·하프</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>2027 일정 미발표 · 예년 10월 중순 예정 · 접수 보통 5월</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
+<tr><td><b>춘천마라톤</b><br><span class="tbl-sub">춘천 · 국내 주요</span></td><td>미발표</td><td>풀코스·하프·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>2027 일정 미발표 · 예년 10월 말 예정 · 접수 보통 6~7월</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
+<tr><td><b>JTBC 서울마라톤</b><br><span class="tbl-sub">서울 · 국내 주요</span></td><td>미발표</td><td>풀코스·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>2027 일정 미발표 · 예년 11월 초 예정 · 접수 보통 4월 추첨</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
+<tr><td><b>서울하프마라톤</b><br><span class="tbl-sub">서울 · 국내 주요</span></td><td>미발표</td><td>하프·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>2027 일정 미발표 · 예년 4월 말 예정 · 접수 보통 12월 중순</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note" style="margin-top:12px">
+      국내 47개 대회에는 서울·대구·수원 같은 메이저와 함께 밀양아리랑·여수해양·태화강·정읍동학·영주소백산·태화강 같은 지역 대회,
+      전국마라톤협회(전마협)가 여는 동계·봄 대회, 안양천·여의도·뚝섬 같은 생활체육 대회까지 포함했습니다. 2027년 일정이 아직 발표되지 않은
+      경주국제·춘천·JTBC 서울·서울하프는 표에 넣지 않고 '일정 미발표'로 앱에만 표시하며, 공식 발표가 나오면 표에 추가합니다.
+      일정과 접수 기간은 각 대회 공식 홈페이지·접수처 공지와 국내 러닝 일정 데이터베이스를 2026년 12월 11일 기준으로 대조해 정리했습니다.
+    </p>
   </section>
 
   <section class="block" id="about">
@@ -306,57 +432,18 @@
     </div>
   </section>
 
-  <section class="block" id="schedule">
-    <h2>2027 국내·해외 주요 마라톤 일정 요약</h2>
-    <p class="sub">2026년 12월 10일 확인 기준입니다. 접수 상태는 오늘 날짜로 계산되며, 주최 측 공지에 따라 바뀔 수 있습니다.</p>
-    <div class="table-scroll">
-      <table class="schedule">
-        <caption class="note" style="caption-side:bottom;text-align:left;padding:8px 12px">표가 잘릴 때는 좌우로 밀어서 확인하세요. 전체 카드·필터·상세 정보는 <a href="https://gazuang10.github.io/marathon-radar/">일정 앱</a>에서 볼 수 있습니다.</caption>
-        <thead>
-          <tr>
-            <th scope="col">대회</th>
-            <th scope="col">대회일</th>
-            <th scope="col">종목</th>
-            <th scope="col">코스</th>
-            <th scope="col">접수 현황</th>
-            <th scope="col">상태</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td><b>고구려마라톤</b><br><span class="tbl-sub">서울 · 국내 주요</span></td><td>2027.02.21 (일)</td><td>풀코스·32K·하프·10km</td><td><span class="tbl-bike">🚲 자전거도로 포함</span></td><td>풀코스·32K·하프·10km 일반 접수 진행 중 · 1.22(금) 17:00 마감 (D-43)</td><td><span class="status-pill st-open">접수중</span></td></tr>
-          <tr><td><b>대구마라톤</b><br><span class="tbl-sub">대구 · 골드라벨</span></td><td>2027.02.28 (일)</td><td>풀코스·10km·5km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>10km·5km 2차 접수 마감 · 12.01(화) 종료</td><td><span class="status-pill st-closed">마감</span></td></tr>
-          <tr><td><b>도쿄마라톤</b><br><span class="tbl-sub">도쿄 · 메이저</span></td><td>2027.03.07 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>일반 추첨 마감 · 자선/여행사 엔트리만 가능</td><td><span class="status-pill st-closed">마감</span></td></tr>
-          <tr><td><b>서울마라톤</b><br><span class="tbl-sub">서울 · 플래티넘라벨</span></td><td>2027.03.21 (일)</td><td>풀코스·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>본접수 마감 · 취소 11.30 종료</td><td><span class="status-pill st-closed">마감</span></td></tr>
-          <tr><td><b>춘천 소양강마라톤</b><br><span class="tbl-sub">춘천 · 국내 주요</span></td><td>2027.03.27 (토)</td><td>10km·5km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>10km·5km 접수 진행 중 · 2.12(금) 18:00 마감 (D-64)</td><td><span class="status-pill st-open">접수중</span></td></tr>
-          <tr><td><b>합천벚꽃마라톤</b><br><span class="tbl-sub">합천 · 국내 주요</span></td><td>2027.03.28 (일)</td><td>풀코스(마감)·하프(마감)·10km·5km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>10km·5km 접수 진행 중 · 마감일 미정 · 풀코스·하프 마감</td><td><span class="status-pill st-open">접수중</span></td></tr>
-          <tr><td><b>인천 K-마라톤</b><br><span class="tbl-sub">인천 · 국내 주요</span></td><td>2027.04.11 (일)</td><td>풀코스·10km·5km</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>추가 접수 진행 중 · 마감일 미공개</td><td><span class="status-pill st-open">접수중</span></td></tr>
-          <tr><td><b>보스턴마라톤</b><br><span class="tbl-sub">보스턴 · 메이저</span></td><td>2027.04.19 (월)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>기준기록(BQ) 접수 마감</td><td><span class="status-pill st-closed">마감</span></td></tr>
-          <tr><td><b>런던마라톤</b><br><span class="tbl-sub">런던 · 메이저</span></td><td>2027.04.24 (토)~4.25(일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>일반 추첨 마감 · 자선 엔트리 가능</td><td><span class="status-pill st-closed">마감</span></td></tr>
-          <tr><td><b>케이프타운마라톤</b><br><span class="tbl-sub">케이프타운 · 메이저</span></td><td>2027.05.23 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>추첨 마감</td><td><span class="status-pill st-closed">마감</span></td></tr>
-          <tr><td><b>시드니마라톤</b><br><span class="tbl-sub">시드니 · 메이저</span></td><td>2027.08.29 (일)</td><td>풀코스</td><td><span class="tbl-bike">🚲 자전거도로 포함</span></td><td>추첨 마감</td><td><span class="status-pill st-closed">마감</span></td></tr>
-          <tr><td><b>베를린마라톤</b><br><span class="tbl-sub">베를린 · 메이저</span></td><td>2027.09.26 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>추첨 마감 · 결과 12.03 발송</td><td><span class="status-pill st-closed">마감</span></td></tr>
-          <tr><td><b>시카고마라톤</b><br><span class="tbl-sub">시카고 · 메이저</span></td><td>2027.10.10 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>추첨 마감 · 결과 12.08~09 발송</td><td><span class="status-pill st-closed">마감</span></td></tr>
-          <tr><td><b>뉴욕마라톤</b><br><span class="tbl-sub">뉴욕 · 메이저</span></td><td>2027.11.07 (일)</td><td>풀코스</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>풀코스 일반 추첨 접수 · 2.03(수) 00:00 시작 (D-55)</td><td><span class="status-pill st-upcoming">접수예정</span></td></tr>
-          <tr><td><b>경주국제마라톤</b><br><span class="tbl-sub">경주 · 국내 주요</span></td><td>미발표</td><td>풀코스·하프</td><td><span class="tbl-bike">❔ 코스 미확인</span></td><td>2027 일정 미발표 · 예년 10월 중순 예정 · 접수 보통 5월</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
-          <tr><td><b>춘천마라톤</b><br><span class="tbl-sub">춘천 · 국내 주요</span></td><td>미발표</td><td>풀코스·하프·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>2027 일정 미발표 · 예년 10월 말 예정 · 접수 보통 6~7월</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
-          <tr><td><b>JTBC 서울마라톤</b><br><span class="tbl-sub">서울 · 국내 주요</span></td><td>미발표</td><td>풀코스·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>2027 일정 미발표 · 예년 11월 초 예정 · 접수 보통 4월 추첨</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
-          <tr><td><b>서울하프마라톤</b><br><span class="tbl-sub">서울 · 국내 주요</span></td><td>미발표</td><td>하프·10km</td><td><span class="tbl-bike">🏙️ 일반 도로 코스</span></td><td>2027 일정 미발표 · 예년 4월 말 예정 · 접수 보통 12월 중순</td><td><span class="status-pill st-tba">일정 미발표</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
   <section class="block" id="months">
     <h2>월별로 보는 2027 시즌 흐름</h2>
     <p class="sub">국내 봄 시즌은 2월 말~4월, 해외 메이저는 3월부터 11월까지 이어집니다. 시즌을 어떻게 나눠 뛸지 계획할 때 참고하세요.</p>
     <div class="month-grid">
-      <div class="month"><b>2월</b><span>고구려마라톤(2/21) · 대구마라톤(2/28). 겨울 마스터즈 대회와 골드라벨 대회로 시즌 시작.</span></div>
-      <div class="month"><b>3월</b><span>도쿄(3/7) · 서울·동아(3/21) · 춘천 소양강(3/27) · 합천벚꽃(3/28). 국내 봄 시즌이 가장 몰리는 달.</span></div>
-      <div class="month"><b>4월</b><span>인천 K(4/11) · 보스턴(4/19) · 런던(4/24~25). 국내 마무리와 해외 메이저가 겹칩니다.</span></div>
-      <div class="month"><b>5월</b><span>케이프타운(5/23). 남반구 가을 시즌 메이저.</span></div>
+      <div class="month"><b>1월</b><span>여수해양(1/10) · 전마협 새해 동계(1/10) · 북극곰(1/23) · 평창 대관령(1/31). 겨울에도 주말마다 대회가 이어집니다.</span></div>
+      <div class="month"><b>2월</b><span>밀양아리랑(2/20) · 고구려(2/21) · 정읍동학(2/28) · <b>경기수원국제하프(2/28)</b>. 시즌 초반 선착순 경쟁이 가장 치열한 달.</span></div>
+      <div class="month"><b>3월</b><span>도쿄(3/7) · 서울·동아(3/21) · 태화강(3/27) · 춘천 소양강(3/27) · 합천벚꽃(3/28). 국내 대회가 가장 몰리는 달(17개).</span></div>
+      <div class="month"><b>4월</b><span>영주소백산(4/4) · 인천 K(4/11) · 통일기원포항(4/25) · 보스턴(4/19) · 런던(4/24~25). 국내 마무리와 해외 메이저가 겹칩니다.</span></div>
+      <div class="month"><b>5월</b><span>서울시민(5/16) · 마스터즈 하프(5/23) · 케이프타운(5/23). 봄 시즌을 닫는 달.</span></div>
       <div class="month"><b>8월</b><span>시드니(8/29). 하버브리지·오페라하우스를 지나는 코스.</span></div>
       <div class="month"><b>9월</b><span>베를린(9/26). 평지 코스로 기록 단축에 유리한 대회.</span></div>
-      <div class="month"><b>10월</b><span>시카고(10/10). 평탄한 도심 순환 코스. 경주국제·춘천마라톤도 예년 10월 개최.</span></div>
+      <div class="month"><b>10월</b><span>시카고(10/10) · 경포마라톤(10/16). 가을 국내 대회는 대부분 2027 일정 발표 전입니다.</span></div>
       <div class="month"><b>11월</b><span>뉴욕(11/7). 5개 자치구를 달리는 시즌 피날레. JTBC 서울마라톤도 예년 11월 초.</span></div>
     </div>
   </section>
@@ -430,7 +517,7 @@
       </p>
       <p class="note">
         마라톤 레이더는 각 대회 주최 기관과 무관한 정보 정리 서비스입니다. 접수 일정·참가비·코스는 주최 측 사정으로 바뀔 수 있으니
-        신청 전 반드시 대회 공식 홈페이지에서 최종 확인하세요. 일정 데이터 기준일은 2026년 12월 10일입니다.
+        신청 전 반드시 대회 공식 홈페이지에서 최종 확인하세요. 일정 데이터 기준일은 2026년 12월 11일입니다.
       </p>
     </div>
   </section>
@@ -457,7 +544,7 @@
 <footer class="site">
   <div class="wrap">
     <p class="foot-brand">마라톤 레이더 — 2027 마라톤 일정·접수 정보</p>
-    <p>일정 기준일 2026-12-10 · 접수 상태는 오늘 날짜로 자동 계산됩니다.</p>
+    <p>일정 기준일 2026-12-11 · 접수 상태는 오늘 날짜로 자동 계산됩니다.</p>
     <p class="note">본 사이트는 대회 주최 기관과 무관하며, 접수 일정·참가비는 주최 측 공지가 우선합니다.</p>
     <p>
       <a href="https://gazuang10.github.io/marathon-radar/">전체 일정 앱</a> ·
